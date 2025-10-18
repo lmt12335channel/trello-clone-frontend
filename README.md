@@ -1,6 +1,6 @@
 Trello Clone - Frontend (React.js)
 
-🚀 Kho lưu trữ Backend: Link đến GitHub Backend của bạn
+🚀 Kho lưu trữ Backend: [Link đến GitHub Backend của bạn](https://github.com/lmt12335channel/trello-clone-backend)
 
 ✨ Tính năng nổi bật
 
